@@ -1,0 +1,1489 @@
+/* ==========================================================
+   Sai Finance Consultancy
+   style.css
+   Part 1
+========================================================== */
+
+/* ==========================================================
+   Google Font
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================================
+   CSS Variables
+========================================================== */
+
+:root{
+
+    --primary:#0B4F9C;
+    --secondary:#FFC107;
+    --dark:#0D1B2A;
+    --light:#F8F9FA;
+    --white:#ffffff;
+    --text:#555555;
+    --heading:#1B263B;
+    --border:#E5E5E5;
+
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+
+    --radius:12px;
+
+    --transition:.35s ease;
+
+}
+
+
+/* ==========================================================
+   Reset
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--light);
+
+    color:var(--text);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+section{
+
+    padding:90px 0;
+
+}
+
+h1,
+h2,
+h3,
+h4{
+
+    color:var(--heading);
+
+    font-weight:700;
+
+}
+
+h2{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    font-size:2.4rem;
+
+}
+
+section>div>p{
+
+    text-align:center;
+
+    max-width:750px;
+
+    margin:0 auto 50px;
+
+}
+
+
+/* ==========================================================
+   Header
+========================================================== */
+
+header{
+
+    width:100%;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+    transition:var(--transition);
+
+    background:transparent;
+
+}
+
+header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+}
+
+.logo h2{
+
+    margin:0;
+
+    color:white;
+
+    font-size:1.8rem;
+
+}
+
+.logo p{
+
+    color:#ddd;
+
+    font-size:.82rem;
+
+    margin-top:5px;
+
+}
+
+/* ==========================================================
+   Sticky Header
+========================================================== */
+
+header.sticky{
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+}
+
+header.sticky .logo h2{
+
+    color:var(--primary);
+
+}
+
+header.sticky .logo p{
+
+    color:#666;
+
+}
+
+
+/* ==========================================================
+   Navigation
+========================================================== */
+
+nav ul{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+    position:relative;
+
+}
+
+header.sticky nav ul li a{
+
+    color:var(--heading);
+
+}
+
+nav ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--secondary);
+
+    transition:var(--transition);
+
+}
+
+nav ul li a:hover::after{
+
+    width:100%;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--secondary);
+
+}
+
+nav ul li a.active{
+
+    color:var(--secondary);
+
+}
+
+
+/* ==========================================================
+   Hero
+========================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:linear-gradient(rgba(11,79,156,.85),
+    rgba(8,40,80,.92));
+
+    color:white;
+
+}
+
+.hero .container{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.hero-content{
+
+    max-width:700px;
+
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:3.7rem;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+.hero h3{
+
+    color:var(--secondary);
+
+    margin-bottom:25px;
+
+    font-size:1.6rem;
+
+}
+
+.hero p{
+
+    color:#f2f2f2;
+
+    margin-bottom:40px;
+
+    font-size:1.08rem;
+
+}
+
+
+/* ==========================================================
+   Buttons
+========================================================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+    cursor:pointer;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.primary-btn{
+
+    background:var(--secondary);
+
+    color:#111;
+
+}
+
+.primary-btn:hover{
+
+    background:#ffcf33;
+
+    transform:translateY(-4px);
+
+}
+
+.secondary-btn{
+
+    border:2px solid white;
+
+    color:white;
+
+}
+
+.secondary-btn:hover{
+
+    background:white;
+
+    color:var(--primary);
+
+}
+
+
+/* ==========================================================
+   Ripple Effect
+========================================================== */
+
+.btn span.ripple{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    transform:scale(0);
+
+    animation:ripple .6s linear;
+
+    background:rgba(255,255,255,.5);
+
+}
+
+@keyframes ripple{
+
+    to{
+
+        transform:scale(4);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================================
+   Scroll Reveal
+========================================================== */
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:all .8s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/* ==========================================================
+   Cards (Common)
+========================================================== */
+
+.feature-card,
+.service-card,
+.bank-grid div,
+.process-grid div,
+.contact-info,
+.contact-form{
+
+    background:white;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+}
+
+
+/* ==========================================================
+   Common Hover
+========================================================== */
+
+.feature-card:hover,
+.service-card:hover,
+.bank-grid div:hover{
+
+    transform:translateY(-8px);
+
+    transition:var(--transition);
+
+}
+
+
+/* ==========================================================
+   Section Background Helpers
+========================================================== */
+
+.about,
+.banks,
+.contact{
+
+    background:white;
+
+}
+
+.services,
+.why-us,
+.process{
+
+    background:#F5F8FC;
+
+}
+
+/* ==========================================================
+   ABOUT SECTION
+========================================================== */
+
+.about .features{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.feature-card{
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:var(--transition);
+
+    border:1px solid transparent;
+
+}
+
+.feature-card:hover{
+
+    border-color:var(--secondary);
+
+}
+
+.feature-card i{
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.feature-card h3{
+
+    margin-bottom:15px;
+
+    font-size:1.35rem;
+
+}
+
+.feature-card p{
+
+    color:var(--text);
+
+}
+
+
+/* ==========================================================
+   SERVICES
+========================================================== */
+
+.services h2{
+
+    margin-bottom:15px;
+
+}
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.service-card{
+
+    padding:45px 30px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+
+    border-bottom:5px solid transparent;
+
+}
+
+.service-card:hover{
+
+    border-bottom:5px solid var(--secondary);
+
+}
+
+.service-card i{
+
+    font-size:3.2rem;
+
+    color:var(--primary);
+
+    margin-bottom:25px;
+
+    transition:var(--transition);
+
+}
+
+.service-card:hover i{
+
+    transform:scale(1.15);
+
+    color:var(--secondary);
+
+}
+
+.service-card h3{
+
+    font-size:1.3rem;
+
+    font-weight:600;
+
+}
+
+
+/* ==========================================================
+   PARTNER BANKS
+========================================================== */
+
+.banks{
+
+    text-align:center;
+
+}
+
+.bank-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+    gap:25px;
+
+    margin-top:55px;
+
+}
+
+.bank-grid div{
+
+    padding:25px;
+
+    font-weight:600;
+
+    font-size:1.05rem;
+
+    border-left:5px solid var(--primary);
+
+    transition:var(--transition);
+
+}
+
+.bank-grid div:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+    border-left:5px solid var(--secondary);
+
+}
+
+
+/* ==========================================================
+   WHY CHOOSE US
+========================================================== */
+
+.why-us{
+
+    text-align:center;
+
+}
+
+.why-us ul{
+
+    max-width:700px;
+
+    margin:50px auto 0;
+
+}
+
+.why-us li{
+
+    background:white;
+
+    padding:18px 30px;
+
+    margin-bottom:18px;
+
+    border-radius:10px;
+
+    box-shadow:var(--shadow);
+
+    text-align:left;
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+}
+
+.why-us li:hover{
+
+    transform:translateX(12px);
+
+    border-left:6px solid var(--secondary);
+
+}
+
+
+/* ==========================================================
+   LOAN PROCESS
+========================================================== */
+
+.process{
+
+    position:relative;
+
+}
+
+.process-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.process-grid div{
+
+    padding:40px 25px;
+
+    text-align:center;
+
+    transition:var(--transition);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.process-grid div:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.process-grid div h3{
+
+    width:70px;
+
+    height:70px;
+
+    margin:0 auto 20px;
+
+    border-radius:50%;
+
+    background:var(--secondary);
+
+    color:#111;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+}
+
+.process-grid div:hover h3{
+
+    background:white;
+
+    color:var(--primary);
+
+}
+
+.process-grid div p{
+
+    font-weight:600;
+
+    font-size:1rem;
+
+}
+
+
+/* ==========================================================
+   SMALL SECTION ANIMATIONS
+========================================================== */
+
+.feature-card,
+.service-card,
+.bank-grid div,
+.process-grid div,
+.why-us li{
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease,
+
+        background .35s ease,
+
+        color .35s ease;
+
+}
+
+.feature-card:hover,
+.service-card:hover,
+.bank-grid div:hover,
+.process-grid div:hover{
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+
+/* ==========================================================
+   DECORATIVE SECTION TITLES
+========================================================== */
+
+section h2{
+
+    position:relative;
+
+    display:inline-block;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    padding-bottom:15px;
+
+}
+
+section h2::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:80px;
+
+    height:4px;
+
+    background:var(--secondary);
+
+    left:50%;
+
+    bottom:0;
+
+    transform:translateX(-50%);
+
+    border-radius:10px;
+
+}
+
+
+/* ==========================================================
+   ICON CIRCLE EFFECT
+========================================================== */
+
+.feature-card i,
+.service-card i{
+
+    width:90px;
+
+    height:90px;
+
+    line-height:90px;
+
+    border-radius:50%;
+
+    background:#eef5ff;
+
+}
+
+.service-card:hover i{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+
+/* ==========================================================
+   LIGHT BACKGROUND PATTERN
+========================================================== */
+
+.services,
+.process{
+
+    background:
+
+    linear-gradient(
+
+        rgba(255,255,255,.9),
+
+        rgba(255,255,255,.9)
+
+    ),
+
+    radial-gradient(
+
+        circle at top right,
+
+        rgba(11,79,156,.08),
+
+        transparent 45%
+
+    );
+
+}
+
+/* ==========================================================
+   CONTACT SECTION
+========================================================== */
+
+.contact-wrapper{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    margin-top:60px;
+
+}
+
+.contact-info,
+.contact-form{
+
+    padding:40px;
+
+}
+
+.contact-info h3{
+
+    margin-bottom:25px;
+
+    color:var(--primary);
+
+}
+
+.contact-info p{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    margin-bottom:18px;
+
+    font-size:1rem;
+
+    color:var(--text);
+
+}
+
+.contact-info i{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+}
+
+.contact-form form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:16px 18px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-family:inherit;
+
+    font-size:1rem;
+
+    transition:var(--transition);
+
+    background:#fff;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(11,79,156,.12);
+
+}
+
+.contact-form textarea{
+
+    resize:vertical;
+
+}
+
+.contact-form button{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:50px;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+
+}
+
+.contact-form button:hover{
+
+    background:var(--secondary);
+
+    color:#111;
+
+    transform:translateY(-3px);
+
+}
+
+
+/* ==========================================================
+   MAP
+========================================================== */
+
+.map{
+
+    background:#eef4fb;
+
+}
+
+.map-placeholder{
+
+    height:420px;
+
+    border-radius:15px;
+
+    background:#dfe7f1;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:1.2rem;
+
+    color:#666;
+
+    border:2px dashed #bbb;
+
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+footer{
+
+    background:var(--dark);
+
+    color:#ddd;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+footer h3{
+
+    color:#fff;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    margin-bottom:10px;
+
+    color:#ccc;
+
+}
+
+
+/* ==========================================================
+   FLOATING BUTTONS
+========================================================== */
+
+.whatsapp,
+.call{
+
+    position:fixed;
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:1.6rem;
+
+    color:#fff;
+
+    right:25px;
+
+    z-index:1000;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+    transition:var(--transition);
+
+}
+
+.whatsapp{
+
+    bottom:95px;
+
+    background:#25D366;
+
+}
+
+.call{
+
+    bottom:20px;
+
+    background:var(--primary);
+
+}
+
+.whatsapp:hover,
+.call:hover{
+
+    transform:scale(1.12);
+
+}
+
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eee;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#06366d;
+
+}
+
+
+/* ==========================================================
+   SELECTION
+========================================================== */
+
+::selection{
+
+    background:var(--secondary);
+
+    color:#111;
+
+}
+
+
+/* ==========================================================
+   SIMPLE FADE-IN
+========================================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero-content{
+
+    animation:fadeUp 1s ease;
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE - TABLET
+========================================================== */
+
+@media (max-width:992px){
+
+    h1{
+
+        font-size:2.8rem !important;
+
+    }
+
+    h2{
+
+        font-size:2rem;
+
+    }
+
+    .contact-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero{
+
+        text-align:center;
+
+    }
+
+    .hero .container{
+
+        justify-content:center;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    nav ul{
+
+        gap:18px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE - MOBILE
+========================================================== */
+
+@media (max-width:768px){
+
+    section{
+
+        padding:70px 0;
+
+    }
+
+    header .container{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:12px;
+
+    }
+
+    .hero{
+
+        min-height:auto;
+
+        padding:160px 0 90px;
+
+    }
+
+    .hero h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .hero h3{
+
+        font-size:1.25rem;
+
+    }
+
+    .service-grid,
+    .bank-grid,
+    .process-grid,
+    .about .features{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-info,
+    .contact-form{
+
+        padding:30px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE - SMALL MOBILE
+========================================================== */
+
+@media (max-width:480px){
+
+    .container{
+
+        width:94%;
+
+    }
+
+    h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero h1{
+
+        font-size:1.9rem;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .whatsapp,
+    .call{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:1.4rem;
+
+        right:15px;
+
+    }
+
+}
